@@ -1,0 +1,49 @@
+<!-- Copyright (c) 2026 Gr.shetty. All rights reserved. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Professional Login</title>
+</head>
+
+<body>
+    <div class="watermark">Gr.shetty</div>
+    <div class="main-container centered-flex">
+        <div class="form-container">
+            <div class="icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <form class="centered-flex">
+                <div class="title">Secure Login</div>
+                <div class="msg"></div>
+                <div class="field">
+                    <input type="text" placeholder="Username" id="uname" autocomplete="off">
+                    <span class="fa-solid fa-user"></span>
+                </div>
+                <div class="field">
+                    <input type="password" placeholder="Password" id="pass">
+                    <span class="fa-solid fa-lock"></span>
+                </div>
+                <div class="action centered-flex">
+                    <label for="remember" class="centered-flex">
+                        <input type="checkbox" id="remember"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <div class="btn-container">
+                    <input type="submit" id="login-btn" value="Login" disabled>
+                </div>
+                <div class="signup">Don't have an account? <a href="#">Sign up</a></div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
